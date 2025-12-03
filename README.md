@@ -660,11 +660,11 @@ Future research directions include: (1) Extension to continuous activity recogni
 
 ---
 
-## 📁 项目目录结构
+## Project Directory Structure
 
 ```
 Nursing_journal/
-├─ 🧠 code/                             # Core Implementation Module
+├─ code/                                # Core Implementation Module
 │  ├─ advanced_experiment.py            # Main Experimental Framework (2800+ lines)
 │  ├─ USAGE.md                          # Comprehensive Usage Guide (430 lines)
 │  ├─ data_loader/                      # Data Loading and Preprocessing
@@ -673,44 +673,44 @@ Nursing_journal/
 │     ├─ advanced_hybrid_model.py       # TransformerGNN-CareNet Core (700+ lines)
 │     └─ visualization_module.py        # Advanced Visualization Engine
 │
-├─ 📊 data_statistics/                  # 数据分析与可视化
-│  ├─ statistical_overview_treemaps/    # 统计概览与树图分析
-│  │  ├─ statistical_overview_treemaps.py (958行)
-│  │  └─ statistics/                    # 生成的统计图表
-│  ├─ temporal_sampling_analysis/       # 时间采样分析
-│  │  ├─ temporal_sampling_analysis.py (476行)
-│  │  └─ statistics/                    # 时间分析图表
-│  ├─ umap_activity_analysis/           # UMAP降维可视化
-│  │  ├─ umap_activity_analysis.py (736行)
-│  │  └─ statistics/                    # UMAP分析图表
-│  ├─ activity_feature_chord_diagrams/  # 弦图关联分析
-│  │  └─ activity_feature_chord_diagrams.py (1126行)
-│  └─ shap_explainability_analysis/     # SHAP可解释性分析
+├─ data_statistics/                     # Data Analysis and Visualization
+│  ├─ statistical_overview_treemaps/    # Statistical Overview with Treemaps
+│  │  ├─ statistical_overview_treemaps.py (958 lines)
+│  │  └─ statistics/                    # Generated Statistical Charts
+│  ├─ temporal_sampling_analysis/       # Temporal Sampling Analysis
+│  │  ├─ temporal_sampling_analysis.py (476 lines)
+│  │  └─ statistics/                    # Temporal Analysis Charts
+│  ├─ umap_activity_analysis/           # UMAP Dimensionality Reduction
+│  │  ├─ umap_activity_analysis.py (736 lines)
+│  │  └─ statistics/                    # UMAP Analysis Charts
+│  ├─ activity_feature_chord_diagrams/  # Chord Diagram Correlation Analysis
+│  │  └─ activity_feature_chord_diagrams.py (1126 lines)
+│  └─ shap_explainability_analysis/     # SHAP Explainability Analysis
 │     └─ shap_explainability_analysis.py
 │
-├─ 📈 results/                          # 实验结果与可视化
-│  ├─ advanced_experiment/              # 实验结果存档
-│  └─ advanced_visualizations/          # 论文级可视化图表
-│     ├─ README.md                      # 图表详细解读（中英文）
-│     ├─ confusion_matrices/            # 混淆矩阵集合
+├─ results/                             # Experimental Results and Visualizations
+│  ├─ advanced_experiment/              # Experiment Results Archive
+│  └─ advanced_visualizations/          # Publication-Quality Visualizations
+│     ├─ README.md                      # Detailed Chart Documentation
+│     ├─ confusion_matrices/            # Confusion Matrix Collection
 │     ├─ comprehensive_wavelet_analysis.svg (1.1MB)
 │     ├─ multi_resolution_analysis.svg (535KB)
 │     ├─ wavelet_comparison_detailed.svg (647KB)
 │     ├─ wavelet_feature_correlation.svg (78KB)
-│     └─ wavelet_analysis_report.txt    # 详细分析报告
+│     └─ wavelet_analysis_report.txt    # Detailed Analysis Report
 │
-├─ 💾 saved_models/                     # 训练模型存储
-│  └─ advanced_models/                  # 11个已训练模型（4-19MB）
+├─ saved_models/                        # Trained Model Storage
+│  └─ advanced_models/                  # 11 Trained Models (4-19MB)
 │
-├─ 📝 logs/                             # 训练日志记录
-│  └─ advanced_experiment_log_*.txt     # 详细训练日志
+├─ logs/                                # Training Log Records
+│  └─ advanced_experiment_log_*.txt     # Detailed Training Logs
 │
-├─ 🗂️ SONAR_ML/                         # 原始数据集（100+个CSV文件）
-├─ 🎨 chord_outputs/                    # 弦图输出
-├─ 📊 statistics/                       # 统计分析输出
-├─ 🔄 preprocessed_data/                # 预处理数据缓存
-├─ 📄 papers/                           # 相关论文资料
-└─ 📚 Nursing_conference/               # 会议资料
+├─ SONAR_ML/                            # Raw Dataset (100+ CSV files)
+├─ chord_outputs/                       # Chord Diagram Outputs
+├─ statistics/                          # Statistical Analysis Outputs
+├─ preprocessed_data/                   # Preprocessed Data Cache
+├─ papers/                              # Related Research Papers
+└─ environment.yml                      # Conda Environment Configuration
 ```
 
 ---
@@ -1070,96 +1070,96 @@ The data processing pipeline implements a systematic eight-stage approach design
 
 ---
 
-## 🚀 快速开始指南
+## Quick Start Guide
 
-### 📋 环境要求
+### Environment Requirements
 ```bash
 # Python 3.9+ 
-# 核心依赖
-pip install torch torchvision torchaudio  # PyTorch深度学习框架
-pip install torch-geometric               # 图神经网络
-pip install numpy pandas scikit-learn    # 数据处理和机器学习
-pip install matplotlib seaborn plotly    # 可视化
-pip install umap-learn pywavelets        # 降维和小波变换
-pip install kaleido squarify shap         # 图表导出和解释性AI
+# Core Dependencies
+pip install torch torchvision torchaudio  # PyTorch Deep Learning Framework
+pip install torch-geometric               # Graph Neural Networks
+pip install numpy pandas scikit-learn    # Data Processing and Machine Learning
+pip install matplotlib seaborn plotly    # Visualization
+pip install umap-learn pywavelets        # Dimensionality Reduction and Wavelet Transform
+pip install kaleido squarify shap         # Chart Export and Explainable AI
 ```
 
-### ⚡ 核心脚本说明
+### Core Scripts
 
-#### 🎯 主实验脚本
+#### Main Experiment Script
 ```bash
-# 完整训练流程（推荐）
+# Full training pipeline (recommended)
 python code/advanced_experiment.py --config full_model
 
-# 快速测试（2个epoch）
+# Quick test (2 epochs)
 python code/advanced_experiment.py --quick --config transformer_only
 
-# 消融研究（所有10种配置）
+# Ablation study (all 10 configurations)
 python code/advanced_experiment.py --config all
 ```
 
-#### 📊 数据分析脚本
+#### Data Analysis Scripts
 ```bash
-# 统计概览分析
+# Statistical overview analysis
 python -m data_statistics.statistical_overview_treemaps.statistical_overview_treemaps
 
-# UMAP活动聚类分析  
+# UMAP activity clustering analysis  
 python -m data_statistics.umap_activity_analysis.umap_activity_analysis
 
-# 活动-特征弦图分析
+# Activity-feature chord diagram analysis
 python -m data_statistics.activity_feature_chord_diagrams.activity_feature_chord_diagrams
 
-# 时间采样一致性分析
+# Temporal sampling consistency analysis
 python -m data_statistics.temporal_sampling_analysis.temporal_sampling_analysis
 ```
 
-#### 🔬 小波变换分析
+#### Wavelet Transform Analysis
 ```bash
-# 生成科研级小波分析图表
+# Generate research-grade wavelet analysis charts
 python code/advanced_experiment.py --generate-wavelet-analysis --sample-ratio 0.1
 ```
 
-### 📁 关键文件详解
+### Key Files
 
-| 文件路径 | 功能描述 | 代码量 |
-|---------|----------|--------|
-| `code/advanced_experiment.py` | 主实验脚本：数据加载、模型训练、评估、日志记录 | 2828行 |
-| `code/ablation_study_sequential.py` | 消融研究：10种模型配置的系统对比 | 1263行 |
-| `code/models/advanced_hybrid_model.py` | TransformerGNN-CareNet核心实现 | 709行 |
-| `code/models/models.py` | 基线模型集合：CNN-LSTM、注意力机制等 | 1095行 |
-| `code/USAGE.md` | 详细使用指南和参数说明 | 430行 |
+| File Path | Description | Lines of Code |
+|-----------|-------------|---------------|
+| `code/advanced_experiment.py` | Main experiment: data loading, training, evaluation, logging | 2828 |
+| `code/ablation_study_sequential.py` | Ablation study: systematic comparison of 10 model configs | 1263 |
+| `code/models/advanced_hybrid_model.py` | TransformerGNN-CareNet core implementation | 709 |
+| `code/models/models.py` | Baseline model collection: CNN-LSTM, attention mechanisms | 1095 |
+| `code/USAGE.md` | Detailed usage guide and parameter descriptions | 430 |
 
-### 🎛️ 可用模型配置
+### Available Model Configurations
 
-| 配置名称 | 模型组件 | 小波变换 | 训练轮数 | 用途 |
-|---------|----------|---------|---------|------|
-| `transformer_only` | Transformer | ✅ | 100 | 时序建模基线 |
-| `gnn_only` | GNN | ✅ | 100 | 空间建模基线 |
-| `transformer_gnn` | Transformer+GNN | ✅ | 100 | 时空融合 |
-| `full_model` | 全部组件 | ✅ | 400 | 完整模型 |
-| `full_model_no_wavelet` | 全部组件 | ❌ | 400 | 无小波对比 |
-| `minimal_baseline` | 仅特征选择 | ✅ | 100 | 最小基线 |
+| Configuration | Components | Wavelet | Epochs | Purpose |
+|---------------|------------|---------|--------|---------|
+| `transformer_only` | Transformer | Yes | 100 | Temporal modeling baseline |
+| `gnn_only` | GNN | Yes | 100 | Spatial modeling baseline |
+| `transformer_gnn` | Transformer+GNN | Yes | 100 | Spatiotemporal fusion |
+| `full_model` | All components | Yes | 400 | Complete model |
+| `full_model_no_wavelet` | All components | No | 400 | Comparison without wavelet |
+| `minimal_baseline` | Feature selection only | Yes | 100 | Minimal baseline |
 
-### 💡 使用技巧
+### Usage Tips
 
-#### 内存优化
+#### Memory Optimization
 ```bash
-# 大数据集分批处理（避免内存溢出）
+# Batch processing for large datasets (avoid memory overflow)
 python code/advanced_experiment.py --preprocess-only --batch-processing --batch-size 2
 
-# 使用数据采样快速测试
+# Quick test with data sampling
 python code/advanced_experiment.py --quick --sample-ratio 0.05 --config transformer_only
 ```
 
-#### 模型管理
+#### Model Management
 ```bash
-# 查看已训练模型
+# List trained models
 python code/advanced_experiment.py --list-models
 
-# 恢复训练
+# Resume training
 python code/advanced_experiment.py --resume saved_models/advanced_models/full_model_20250808_131048.pth
 
-# 加载模型评估
+# Load model for evaluation
 python code/advanced_experiment.py --load-model saved_models/advanced_models/transformer_only_20250804_085929.pth
 ```
 
@@ -1303,33 +1303,33 @@ The extensive visualization and analysis framework developed for this research p
 
 ---
 
-## 🛠️ 故障排除与常见问题
+## Troubleshooting and FAQ
 
-### 📦 依赖问题
+### Dependency Issues
 ```bash
-# 常见缺失依赖及解决方案
-pip install squarify          # 树图可视化
-pip install kaleido           # Plotly SVG导出
-pip install torch-geometric   # 图神经网络
-pip install pywavelets        # 小波变换
+# Common missing dependencies and solutions
+pip install squarify          # Treemap visualization
+pip install kaleido           # Plotly SVG export
+pip install torch-geometric   # Graph Neural Networks
+pip install pywavelets        # Wavelet Transform
 ```
 
-### 🐛 运行时错误
+### Runtime Errors
 ```bash
-# 模块导入错误 - 使用正确的模块运行方式
+# Module import error - use correct module execution method
 python -m data_statistics.umap_activity_analysis.umap_activity_analysis
 
-# 内存不足 - 使用数据采样
+# Out of memory - use data sampling
 python code/advanced_experiment.py --sample-ratio 0.1 --quick
 
-# CUDA错误 - 使用CPU模式
+# CUDA error - use CPU mode
 export CUDA_VISIBLE_DEVICES=""
 ```
 
-### 📊 输出文件问题
-- **SVG文件过大**：正常现象，高质量矢量图支持无损缩放
-- **图表显示异常**：确保使用支持SVG的查看器
-- **路径不存在错误**：脚本会自动创建必要目录
+### Output File Issues
+- **Large SVG files**: Normal behavior, high-quality vector graphics support lossless scaling
+- **Chart display issues**: Ensure you use an SVG-compatible viewer
+- **Path not found errors**: Scripts automatically create necessary directories
 
 ---
 
