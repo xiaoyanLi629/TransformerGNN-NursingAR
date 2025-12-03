@@ -1,0 +1,16 @@
+{
+  "transformer_gnn": {
+    "config": {
+      "enable_transformer": true,
+      "enable_gnn": true,
+      "enable_feature_selection": false,
+      "enable_correlation": false
+    },
+    "training_time": 157098.63102269173,
+    "best_val_acc": 0.5752688172043011,
+    "test_accuracy": 0.17755856966707767,
+    "test_f1": 0.18034258135131243,
+    "test_precision": 0.20363597032829042,
+    "test_recall": 0.17755856966707767
+  }
+}

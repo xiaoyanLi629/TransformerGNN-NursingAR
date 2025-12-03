@@ -1,0 +1,367 @@
+{
+  "analysis_timestamp": "2025-10-09 23:02:25",
+  "model_info": {
+    "model_name": "transformer_only",
+    "architecture": "TransformerGNNCareNet",
+    "input_size": 70,
+    "num_classes": 23,
+    "test_accuracy": null,
+    "training_epochs": 0,
+    "training_time": 1056.2213141918182,
+    "saved_timestamp": "2025-08-04 08:59:29",
+    "hybrid_config": null
+  },
+  "data_info": {
+    "num_samples_analyzed": 100,
+    "num_features": 70,
+    "num_classes": 21,
+    "feature_names": [
+      "Quat-W LF",
+      "Quat-X LF",
+      "Quat-Y LF",
+      "Quat-Z LF",
+      "dq-W LF",
+      "dq-X LF",
+      "dq-Y LF",
+      "dq-Z LF",
+      "dv-1 LF",
+      "dv-2 LF",
+      "dv-3 LF",
+      "Mag-X LF",
+      "Mag-Y LF",
+      "Mag-Z LF",
+      "Quat-W LW",
+      "Quat-X LW",
+      "Quat-Y LW",
+      "Quat-Z LW",
+      "dq-W LW",
+      "dq-X LW",
+      "dq-Y LW",
+      "dq-Z LW",
+      "dv-1 LW",
+      "dv-2 LW",
+      "dv-3 LW",
+      "Mag-X LW",
+      "Mag-Y LW",
+      "Mag-Z LW",
+      "Quat-W ST",
+      "Quat-X ST",
+      "Quat-Y ST",
+      "Quat-Z ST",
+      "dq-W ST",
+      "dq-X ST",
+      "dq-Y ST",
+      "dq-Z ST",
+      "dv-1 ST",
+      "dv-2 ST",
+      "dv-3 ST",
+      "Mag-X ST",
+      "Mag-Y ST",
+      "Mag-Z ST",
+      "Quat-W RW",
+      "Quat-X RW",
+      "Quat-Y RW",
+      "Quat-Z RW",
+      "dq-W RW",
+      "dq-X RW",
+      "dq-Y RW",
+      "dq-Z RW",
+      "dv-1 RW",
+      "dv-2 RW",
+      "dv-3 RW",
+      "Mag-X RW",
+      "Mag-Y RW",
+      "Mag-Z RW",
+      "Quat-W RF",
+      "Quat-X RF",
+      "Quat-Y RF",
+      "Quat-Z RF",
+      "dq-W RF",
+      "dq-X RF",
+      "dq-Y RF",
+      "dq-Z RF",
+      "dv-1 RF",
+      "dv-2 RF",
+      "dv-3 RF",
+      "Mag-X RF",
+      "Mag-Y RF",
+      "Mag-Z RF"
+    ],
+    "class_names": [
+      "Change Clothes",
+      "Clean Up",
+      "Collect Dishes",
+      "Comb Hair",
+      "Deliver Food",
+      "Dental Care",
+      "Documentation",
+      "Kitchen Preparation",
+      "Make Bed",
+      "Null - Activity",
+      "Pour Drinks",
+      "Prepare Bath",
+      "Push Wheelchair",
+      "Put Accessories",
+      "Put Food On Plate",
+      "Serve Food",
+      "Wash At Sink",
+      "Wash Hair",
+      "Wash In Bed",
+      "Wheelchair Transfer",
+      "Wipe Up"
+    ]
+  },
+  "shap_analysis": {
+    "global_feature_importance": {
+      "feature_importance": [
+        {
+          "feature": "dv-2 LF",
+          "importance": 0.0041459675395183505
+        },
+        {
+          "feature": "Quat-Y LF",
+          "importance": 0.00391989374746077
+        },
+        {
+          "feature": "dv-3 LF",
+          "importance": 0.003789784131109246
+        },
+        {
+          "feature": "Mag-Z LF",
+          "importance": 0.0029537218239044103
+        },
+        {
+          "feature": "Quat-X LW",
+          "importance": 0.00277802826923819
+        },
+        {
+          "feature": "dv-1 LF",
+          "importance": 0.0024979806005658556
+        },
+        {
+          "feature": "Quat-X LF",
+          "importance": 0.002432872146043063
+        },
+        {
+          "feature": "Quat-Z LW",
+          "importance": 0.002356421591449019
+        },
+        {
+          "feature": "Mag-Y LF",
+          "importance": 0.001972928746320169
+        },
+        {
+          "feature": "dq-Z LW",
+          "importance": 0.0019024266154192588
+        },
+        {
+          "feature": "dq-X LF",
+          "importance": 0.0018897219067664007
+        },
+        {
+          "feature": "Mag-X LF",
+          "importance": 0.0018427202660060852
+        },
+        {
+          "feature": "dq-W LW",
+          "importance": 0.0016833939942140618
+        },
+        {
+          "feature": "dq-Y LW",
+          "importance": 0.001635052903265222
+        },
+        {
+          "feature": "Quat-Z LF",
+          "importance": 0.0014488704859067583
+        },
+        {
+          "feature": "dq-Z LF",
+          "importance": 0.0005398084510653307
+        },
+        {
+          "feature": "dv-1 LW",
+          "importance": 0.00041926538184627215
+        },
+        {
+          "feature": "dq-W LF",
+          "importance": 0.00041407001076699965
+        },
+        {
+          "feature": "dq-Y LF",
+          "importance": 0.00040197165000749644
+        },
+        {
+          "feature": "Quat-W LW",
+          "importance": 0.00033703128893534056
+        },
+        {
+          "feature": "Quat-Y LW",
+          "importance": 7.963709988499377e-05
+        },
+        {
+          "feature": "dq-X LW",
+          "importance": 7.754345139513268e-05
+        },
+        {
+          "feature": "Quat-W LF",
+          "importance": 2.067763909558752e-05
+        }
+      ],
+      "sensor_group_importance": {
+        "Quaternion": 0.0016716790335017154,
+        "Quaternion Derivative": 0.0010679986228624878,
+        "Velocity": 0.002713249413259931,
+        "Magnetic": 0.0022564569454102215,
+        "Other": 0.0
+      },
+      "top_10_features": [
+        {
+          "feature": "dv-2 LF",
+          "importance": 0.0041459675395183505
+        },
+        {
+          "feature": "Quat-Y LF",
+          "importance": 0.00391989374746077
+        },
+        {
+          "feature": "dv-3 LF",
+          "importance": 0.003789784131109246
+        },
+        {
+          "feature": "Mag-Z LF",
+          "importance": 0.0029537218239044103
+        },
+        {
+          "feature": "Quat-X LW",
+          "importance": 0.00277802826923819
+        },
+        {
+          "feature": "dv-1 LF",
+          "importance": 0.0024979806005658556
+        },
+        {
+          "feature": "Quat-X LF",
+          "importance": 0.002432872146043063
+        },
+        {
+          "feature": "Quat-Z LW",
+          "importance": 0.002356421591449019
+        },
+        {
+          "feature": "Mag-Y LF",
+          "importance": 0.001972928746320169
+        },
+        {
+          "feature": "dq-Z LW",
+          "importance": 0.0019024266154192588
+        }
+      ]
+    },
+    "activity_specific_importance": {
+      "Change Clothes": {
+        "feature_importance": [
+          {
+            "feature": "Quat-Y LF",
+            "importance": 0.004135541883785892
+          },
+          {
+            "feature": "dv-3 LF",
+            "importance": 0.0035594092297737945
+          },
+          {
+            "feature": "dv-2 LF",
+            "importance": 0.0032504248864714345
+          },
+          {
+            "feature": "Quat-X LF",
+            "importance": 0.0027602784936391735
+          },
+          {
+            "feature": "dq-W LW",
+            "importance": 0.002751457228089798
+          },
+          {
+            "feature": "Quat-X LW",
+            "importance": 0.0027013018769869914
+          },
+          {
+            "feature": "Quat-Z LW",
+            "importance": 0.0026181606913838274
+          },
+          {
+            "feature": "Mag-Y LF",
+            "importance": 0.002481998364083407
+          },
+          {
+            "feature": "dq-X LF",
+            "importance": 0.002401787456972602
+          },
+          {
+            "feature": "Mag-Z LF",
+            "importance": 0.0022373593711677627
+          },
+          {
+            "feature": "dq-Z LW",
+            "importance": 0.0021943633482867275
+          },
+          {
+            "feature": "dv-1 LF",
+            "importance": 0.0021831031225464956
+          },
+          {
+            "feature": "Quat-Z LF",
+            "importance": 0.001846932795352067
+          },
+          {
+            "feature": "Mag-X LF",
+            "importance": 0.0017247457134318969
+          },
+          {
+            "feature": "dq-Y LW",
+            "importance": 0.0015728085448733372
+          },
+          {
+            "feature": "dq-Z LF",
+            "importance": 0.0007177094408102505
+          },
+          {
+            "feature": "dq-W LF",
+            "importance": 0.0005068288553494335
+          },
+          {
+            "feature": "Quat-W LW",
+            "importance": 0.00042080458659010645
+          },
+          {
+            "feature": "dq-Y LF",
+            "importance": 0.00041144323399515615
+          },
+          {
+            "feature": "dv-1 LW",
+            "importance": 0.0002815592082673909
+          },
+          {
+            "feature": "dq-X LW",
+            "importance": 0.00010235444981007531
+          },
+          {
+            "feature": "Quat-Y LW",
+            "importance": 7.108786492358095e-05
+          },
+          {
+            "feature": "Quat-W LF",
+            "importance": 3.3498603258552755e-05
+          }
+        ],
+        "top_5_features": [
+          "Quat-Y LF",
+          "dv-3 LF",
+          "dv-2 LF",
+          "Quat-X LF",
+          "dq-W LW"
+        ],
+        "sample_count": "15"
+      }
+    }
+  }
+}

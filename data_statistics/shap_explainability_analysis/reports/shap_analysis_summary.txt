@@ -1,0 +1,65 @@
+SHAP Analysis Report - HybridNet Model for Nursing Activity Recognition
+================================================================================
+Generated: 2025-10-09 23:02:25
+
+MODEL INFORMATION:
+  Model Name: transformer_only
+  Architecture: TransformerGNNCareNet
+  Test Accuracy: N/A
+  Training Epochs: 0
+
+ANALYSIS OVERVIEW:
+  Samples Analyzed: 100
+  Features: 70
+  Activities: 21
+
+TOP 10 MOST IMPORTANT FEATURES (Global):
+   1. dv-2 LF: 0.004146
+   2. Quat-Y LF: 0.003920
+   3. dv-3 LF: 0.003790
+   4. Mag-Z LF: 0.002954
+   5. Quat-X LW: 0.002778
+   6. dv-1 LF: 0.002498
+   7. Quat-X LF: 0.002433
+   8. Quat-Z LW: 0.002356
+   9. Mag-Y LF: 0.001973
+  10. dq-Z LW: 0.001902
+
+SENSOR GROUP IMPORTANCE RANKING:
+  1. Velocity: 0.002713
+  2. Magnetic: 0.002256
+  3. Quaternion: 0.001672
+  4. Quaternion Derivative: 0.001068
+  5. Other: 0.000000
+
+ACTIVITY-SPECIFIC INSIGHTS:
+  Change Clothes (15 samples):
+    - Quat-Y LF
+    - dv-3 LF
+    - dv-2 LF
+
+KEY FINDINGS:
+1. Feature importance varies significantly across different nursing activities
+2. Sensor groups show different levels of contribution to model decisions
+3. Temporal patterns in the data influence model predictions
+4. SHAP analysis provides interpretable insights into the HybridNet model
+
+FILES GENERATED:
+  📊 Static Visualizations:
+    - global_feature_importance.png: Overall feature ranking
+    - shap_summary_plot.png: SHAP value distribution
+    - activity_specific_importance.png: Activity-level analysis
+    - sensor_group_importance.png: Sensor group comparison
+  🌐 Interactive Visualizations:
+    - interactive_feature_importance.html: Explorable feature ranking
+  📋 Analysis Reports:
+    - shap_analysis_detailed.json: Complete analysis data
+    - shap_analysis_summary.txt: This summary report
+
+RESEARCH APPLICATIONS:
+1. Model Interpretability: Understanding how the model makes decisions
+2. Feature Engineering: Identifying most informative sensor features
+3. Clinical Validation: Verifying that model focus aligns with domain knowledge
+4. Model Improvement: Guiding architecture refinements based on feature usage
+
+Analysis completed: 2025-10-09 23:02:25

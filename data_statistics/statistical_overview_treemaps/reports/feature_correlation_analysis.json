@@ -1,0 +1,108 @@
+{
+  "total_feature_pairs": 4830,
+  "strong_correlations_count": 16,
+  "max_correlation": 0.9592355762043404,
+  "mean_abs_correlation": 0.04164265805274193,
+  "std_correlation": 0.09538836916962479,
+  "correlations_above_05": 32,
+  "correlations_above_07": 16,
+  "correlations_above_09": 12,
+  "top_20_correlations": [
+    {
+      "feature_1": "Quat_W_RF",
+      "feature_2": "Quat_Y_RF",
+      "correlation": -0.9592355762043404,
+      "abs_correlation": 0.9592355762043404
+    },
+    {
+      "feature_1": "Quat_X_RF",
+      "feature_2": "Quat_Z_RF",
+      "correlation": 0.9578589122908352,
+      "abs_correlation": 0.9578589122908352
+    },
+    {
+      "feature_1": "Quat_X_LF",
+      "feature_2": "Quat_Z_LF",
+      "correlation": 0.9264128856006881,
+      "abs_correlation": 0.9264128856006881
+    },
+    {
+      "feature_1": "Quat_W_LF",
+      "feature_2": "Quat_Y_LF",
+      "correlation": -0.9201284031468657,
+      "abs_correlation": 0.9201284031468657
+    },
+    {
+      "feature_1": "Quat_X_ST",
+      "feature_2": "Quat_Z_ST",
+      "correlation": 0.9191814798098743,
+      "abs_correlation": 0.9191814798098743
+    },
+    {
+      "feature_1": "Quat_W_ST",
+      "feature_2": "Quat_Y_ST",
+      "correlation": -0.9108750413788005,
+      "abs_correlation": 0.9108750413788005
+    },
+    {
+      "feature_1": "dv[2]_RW",
+      "feature_2": "Mag_Y_RW",
+      "correlation": -0.7671335939021706,
+      "abs_correlation": 0.7671335939021706
+    },
+    {
+      "feature_1": "dv[2]_LW",
+      "feature_2": "Mag_Y_LW",
+      "correlation": -0.7054548270715648,
+      "abs_correlation": 0.7054548270715648
+    },
+    {
+      "feature_1": "dv[3]_RW",
+      "feature_2": "Mag_Z_RW",
+      "correlation": -0.6766858792627203,
+      "abs_correlation": 0.6766858792627203
+    },
+    {
+      "feature_1": "dv[1]_LW",
+      "feature_2": "Mag_X_LW",
+      "correlation": -0.6529959219897956,
+      "abs_correlation": 0.6529959219897956
+    },
+    {
+      "feature_1": "dv[1]_RW",
+      "feature_2": "Mag_X_RW",
+      "correlation": -0.6312211603501252,
+      "abs_correlation": 0.6312211603501252
+    },
+    {
+      "feature_1": "Mag_Z_ST",
+      "feature_2": "Mag_X_RF",
+      "correlation": 0.6199296894621245,
+      "abs_correlation": 0.6199296894621245
+    },
+    {
+      "feature_1": "Mag_Z_LW",
+      "feature_2": "Mag_Z_ST",
+      "correlation": 0.5542094052585183,
+      "abs_correlation": 0.5542094052585183
+    },
+    {
+      "feature_1": "Quat_W_LW",
+      "feature_2": "Quat_X_LW",
+      "correlation": -0.5505170302897302,
+      "abs_correlation": 0.5505170302897302
+    },
+    {
+      "feature_1": "Quat_Y_LW",
+      "feature_2": "Quat_Z_LW",
+      "correlation": -0.5416405149589657,
+      "abs_correlation": 0.5416405149589657
+    },
+    {
+      "feature_1": "dq_X_ST",
+      "feature_2": "dq_Z_ST",
+      "correlation": 0.5006320367000722,
+      "abs_correlation": 0.5006320367000722
+    }
+  ]
+}

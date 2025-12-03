@@ -1,0 +1,852 @@
+================================================================================
+WAVELET TRANSFORM ANALYSIS REPORT
+================================================================================
+
+Analysis Date: 2025-08-06 13:12:40
+Number of signals analyzed: 15
+Data points per signal: 2000
+
+SIGNAL SUMMARY:
+----------------------------------------
+Signal: LF_quat_mag
+  Length: 2000
+  Mean: 1.000032
+  Std: 0.000024
+  Min: 1.000000
+  Max: 1.000081
+  Range: 0.000081
+
+Signal: LF_vel_mag
+  Length: 2000
+  Mean: 0.163911
+  Std: 0.014787
+  Min: 0.082032
+  Max: 0.526852
+  Range: 0.444820
+
+Signal: LF_mag_mag
+  Length: 2000
+  Mean: 0.980278
+  Std: 0.230321
+  Min: 0.538876
+  Max: 1.614290
+  Range: 1.075415
+
+Signal: LW_quat_mag
+  Length: 2000
+  Mean: nan
+  Std: nan
+  Min: nan
+  Max: nan
+  Range: nan
+
+Signal: LW_vel_mag
+  Length: 2000
+  Mean: nan
+  Std: nan
+  Min: nan
+  Max: nan
+  Range: nan
+
+Signal: LW_mag_mag
+  Length: 2000
+  Mean: nan
+  Std: nan
+  Min: nan
+  Max: nan
+  Range: nan
+
+Signal: ST_quat_mag
+  Length: 2000
+  Mean: 1.000025
+  Std: 0.000019
+  Min: 0.999987
+  Max: 1.000067
+  Range: 0.000081
+
+Signal: ST_vel_mag
+  Length: 2000
+  Mean: 0.164231
+  Std: 0.009199
+  Min: 0.121336
+  Max: 0.410419
+  Range: 0.289083
+
+Signal: ST_mag_mag
+  Length: 2000
+  Mean: 0.733528
+  Std: 0.160620
+  Min: 0.176773
+  Max: 1.312419
+  Range: 1.135646
+
+Signal: RW_quat_mag
+  Length: 2000
+  Mean: 1.000017
+  Std: 0.000011
+  Min: 1.000000
+  Max: 1.000034
+  Range: 0.000034
+
+Signal: RW_vel_mag
+  Length: 2000
+  Mean: 0.173917
+  Std: 0.041856
+  Min: 0.027573
+  Max: 0.704928
+  Range: 0.677355
+
+Signal: RW_mag_mag
+  Length: 2000
+  Mean: 1.190527
+  Std: 0.333726
+  Min: 0.204226
+  Max: 2.653259
+  Range: 2.449033
+
+Signal: RF_quat_mag
+  Length: 2000
+  Mean: 1.000022
+  Std: 0.000021
+  Min: 0.999997
+  Max: 1.000071
+  Range: 0.000074
+
+Signal: RF_vel_mag
+  Length: 2000
+  Mean: 0.166145
+  Std: 0.013909
+  Min: 0.056742
+  Max: 0.393716
+  Range: 0.336974
+
+Signal: RF_mag_mag
+  Length: 2000
+  Mean: 1.012032
+  Std: 0.215102
+  Min: 0.213170
+  Max: 1.402456
+  Range: 1.189286
+
+WAVELET ANALYSIS RESULTS:
+----------------------------------------
+Feature Set: LF_quat_mag_db4
+  Total Energy: 2167.905767
+    approx_energy: 2072.583024 (95.60%)
+    detail_1_energy: 40.051583 (1.85%)
+    detail_2_energy: 28.881942 (1.33%)
+    detail_3_energy: 15.178572 (0.70%)
+    detail_4_energy: 6.803714 (0.31%)
+    detail_5_energy: 4.406932 (0.20%)
+  Statistical Properties:
+    Average mean: -0.055802
+    Average std: 1.188012
+    Average skewness: -0.832523
+    Average kurtosis: 44.727905
+
+Feature Set: LF_quat_mag_haar
+  Total Energy: 2010.109132
+    approx_energy: 1856.692760 (92.37%)
+    detail_1_energy: 57.238314 (2.85%)
+    detail_2_energy: 59.141203 (2.94%)
+    detail_3_energy: 19.912634 (0.99%)
+    detail_4_energy: 7.317813 (0.36%)
+    detail_5_energy: 9.806409 (0.49%)
+  Statistical Properties:
+    Average mean: -0.000559
+    Average std: 1.261875
+    Average skewness: -0.906579
+    Average kurtosis: 58.597438
+
+Feature Set: LF_quat_mag_coif2
+  Total Energy: 2255.612532
+    approx_energy: 2161.178643 (95.81%)
+    detail_1_energy: 34.831673 (1.54%)
+    detail_2_energy: 32.354678 (1.43%)
+    detail_3_energy: 15.764787 (0.70%)
+    detail_4_energy: 6.186829 (0.27%)
+    detail_5_energy: 5.295922 (0.23%)
+  Statistical Properties:
+    Average mean: -0.026789
+    Average std: 1.174553
+    Average skewness: 0.001447
+    Average kurtosis: 39.166554
+
+Feature Set: LF_vel_mag_db4
+  Total Energy: 2015.257980
+    approx_energy: 81.069892 (4.02%)
+    detail_1_energy: 58.442031 (2.90%)
+    detail_2_energy: 172.683282 (8.57%)
+    detail_3_energy: 282.911558 (14.04%)
+    detail_4_energy: 523.474693 (25.98%)
+    detail_5_energy: 896.676524 (44.49%)
+  Statistical Properties:
+    Average mean: -0.058954
+    Average std: 1.025567
+    Average skewness: -0.481876
+    Average kurtosis: 41.652295
+
+Feature Set: LF_vel_mag_haar
+  Total Energy: 2000.536607
+    approx_energy: 77.008649 (3.85%)
+    detail_1_energy: 50.725816 (2.54%)
+    detail_2_energy: 141.952073 (7.10%)
+    detail_3_energy: 271.349879 (13.56%)
+    detail_4_energy: 402.828435 (20.14%)
+    detail_5_energy: 1056.671754 (52.82%)
+  Statistical Properties:
+    Average mean: -0.007499
+    Average std: 1.004379
+    Average skewness: -1.996927
+    Average kurtosis: 56.458954
+
+Feature Set: LF_vel_mag_coif2
+  Total Energy: 2004.158116
+    approx_energy: 78.885756 (3.94%)
+    detail_1_energy: 50.469606 (2.52%)
+    detail_2_energy: 184.105735 (9.19%)
+    detail_3_energy: 284.279869 (14.18%)
+    detail_4_energy: 324.595575 (16.20%)
+    detail_5_energy: 1081.821576 (53.98%)
+  Statistical Properties:
+    Average mean: 0.010432
+    Average std: 0.985378
+    Average skewness: -0.265123
+    Average kurtosis: 56.098167
+
+Feature Set: LF_mag_mag_db4
+  Total Energy: 2025.952674
+    approx_energy: 1731.024414 (85.44%)
+    detail_1_energy: 113.107702 (5.58%)
+    detail_2_energy: 57.110745 (2.82%)
+    detail_3_energy: 49.870994 (2.46%)
+    detail_4_energy: 40.622624 (2.01%)
+    detail_5_energy: 34.216194 (1.69%)
+  Statistical Properties:
+    Average mean: -0.006955
+    Average std: 1.307409
+    Average skewness: 0.322163
+    Average kurtosis: 5.734896
+
+Feature Set: LF_mag_mag_haar
+  Total Energy: 2009.227719
+    approx_energy: 1596.820363 (79.47%)
+    detail_1_energy: 182.744227 (9.10%)
+    detail_2_energy: 79.355862 (3.95%)
+    detail_3_energy: 54.174286 (2.70%)
+    detail_4_energy: 44.008028 (2.19%)
+    detail_5_energy: 52.124953 (2.59%)
+  Statistical Properties:
+    Average mean: 0.022119
+    Average std: 1.418272
+    Average skewness: -0.470370
+    Average kurtosis: 11.218618
+
+Feature Set: LF_mag_mag_coif2
+  Total Energy: 2098.002268
+    approx_energy: 1828.279868 (87.14%)
+    detail_1_energy: 85.935515 (4.10%)
+    detail_2_energy: 58.844993 (2.80%)
+    detail_3_energy: 49.645791 (2.37%)
+    detail_4_energy: 39.188336 (1.87%)
+    detail_5_energy: 36.107765 (1.72%)
+  Statistical Properties:
+    Average mean: 0.003884
+    Average std: 1.271260
+    Average skewness: 0.439646
+    Average kurtosis: 5.081540
+
+Feature Set: LW_quat_mag_db4
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_quat_mag_haar
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_quat_mag_coif2
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_vel_mag_db4
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_vel_mag_haar
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_vel_mag_coif2
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_mag_mag_db4
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_mag_mag_haar
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: LW_mag_mag_coif2
+  Total Energy: nan
+    approx_energy: nan (0.00%)
+    detail_1_energy: nan (0.00%)
+    detail_2_energy: nan (0.00%)
+    detail_3_energy: nan (0.00%)
+    detail_4_energy: nan (0.00%)
+    detail_5_energy: nan (0.00%)
+  Statistical Properties:
+    Average mean: nan
+    Average std: nan
+    Average skewness: nan
+    Average kurtosis: nan
+
+Feature Set: ST_quat_mag_db4
+  Total Energy: 2052.547463
+    approx_energy: 1889.062954 (92.04%)
+    detail_1_energy: 75.357904 (3.67%)
+    detail_2_energy: 46.889437 (2.28%)
+    detail_3_energy: 22.138921 (1.08%)
+    detail_4_energy: 12.212209 (0.59%)
+    detail_5_energy: 6.886039 (0.34%)
+  Statistical Properties:
+    Average mean: 0.003411
+    Average std: 1.234042
+    Average skewness: -1.550306
+    Average kurtosis: 41.864922
+
+Feature Set: ST_quat_mag_haar
+  Total Energy: 2020.616702
+    approx_energy: 1778.922601 (88.04%)
+    detail_1_energy: 93.969061 (4.65%)
+    detail_2_energy: 80.566742 (3.99%)
+    detail_3_energy: 38.719830 (1.92%)
+    detail_4_energy: 11.136599 (0.55%)
+    detail_5_energy: 17.301869 (0.86%)
+  Statistical Properties:
+    Average mean: 0.017494
+    Average std: 1.335046
+    Average skewness: 2.165678
+    Average kurtosis: 55.290487
+
+Feature Set: ST_quat_mag_coif2
+  Total Energy: 2182.720238
+    approx_energy: 2027.152792 (92.87%)
+    detail_1_energy: 58.129344 (2.66%)
+    detail_2_energy: 56.214589 (2.58%)
+    detail_3_energy: 22.032811 (1.01%)
+    detail_4_energy: 10.361902 (0.47%)
+    detail_5_energy: 8.828800 (0.40%)
+  Statistical Properties:
+    Average mean: 0.074923
+    Average std: 1.219650
+    Average skewness: 1.494055
+    Average kurtosis: 38.223630
+
+Feature Set: ST_vel_mag_db4
+  Total Energy: 2023.138380
+    approx_energy: 77.260492 (3.82%)
+    detail_1_energy: 76.874084 (3.80%)
+    detail_2_energy: 82.321177 (4.07%)
+    detail_3_energy: 277.126005 (13.70%)
+    detail_4_energy: 501.343753 (24.78%)
+    detail_5_energy: 1008.212868 (49.83%)
+  Statistical Properties:
+    Average mean: -0.030070
+    Average std: 0.989754
+    Average skewness: 0.674563
+    Average kurtosis: 33.167228
+
+Feature Set: ST_vel_mag_haar
+  Total Energy: 2000.094449
+    approx_energy: 57.102628 (2.85%)
+    detail_1_energy: 56.093759 (2.80%)
+    detail_2_energy: 127.028946 (6.35%)
+    detail_3_energy: 256.241047 (12.81%)
+    detail_4_energy: 427.108483 (21.35%)
+    detail_5_energy: 1076.519586 (53.82%)
+  Statistical Properties:
+    Average mean: -0.002369
+    Average std: 0.978934
+    Average skewness: -1.236046
+    Average kurtosis: 43.976123
+
+Feature Set: ST_vel_mag_coif2
+  Total Energy: 2042.161306
+    approx_energy: 95.540672 (4.68%)
+    detail_1_energy: 59.511922 (2.91%)
+    detail_2_energy: 98.888660 (4.84%)
+    detail_3_energy: 276.030203 (13.52%)
+    detail_4_energy: 341.112206 (16.70%)
+    detail_5_energy: 1171.077643 (57.35%)
+  Statistical Properties:
+    Average mean: -0.059132
+    Average std: 0.968499
+    Average skewness: -2.097929
+    Average kurtosis: 42.366506
+
+Feature Set: ST_mag_mag_db4
+  Total Energy: 3072.098530
+    approx_energy: 2288.980508 (74.51%)
+    detail_1_energy: 173.708125 (5.65%)
+    detail_2_energy: 124.507868 (4.05%)
+    detail_3_energy: 157.309182 (5.12%)
+    detail_4_energy: 147.482716 (4.80%)
+    detail_5_energy: 180.110131 (5.86%)
+  Statistical Properties:
+    Average mean: -0.158223
+    Average std: 1.659849
+    Average skewness: -0.131913
+    Average kurtosis: 4.177438
+
+Feature Set: ST_mag_mag_haar
+  Total Energy: 2001.236523
+    approx_energy: 1103.890231 (55.16%)
+    detail_1_energy: 170.202440 (8.50%)
+    detail_2_energy: 216.437634 (10.82%)
+    detail_3_energy: 150.145435 (7.50%)
+    detail_4_energy: 178.350174 (8.91%)
+    detail_5_energy: 182.210609 (9.10%)
+  Statistical Properties:
+    Average mean: 0.000484
+    Average std: 1.490407
+    Average skewness: 0.155078
+    Average kurtosis: 6.353883
+
+Feature Set: ST_mag_mag_coif2
+  Total Energy: 3315.995606
+    approx_energy: 2536.327164 (76.49%)
+    detail_1_energy: 168.784981 (5.09%)
+    detail_2_energy: 128.846642 (3.89%)
+    detail_3_energy: 149.415207 (4.51%)
+    detail_4_energy: 164.607310 (4.96%)
+    detail_5_energy: 168.014302 (5.07%)
+  Statistical Properties:
+    Average mean: -0.193016
+    Average std: 1.668227
+    Average skewness: -0.292459
+    Average kurtosis: 4.591171
+
+Feature Set: RW_quat_mag_db4
+  Total Energy: 2203.017857
+    approx_energy: 2084.706474 (94.63%)
+    detail_1_energy: 51.029262 (2.32%)
+    detail_2_energy: 32.905981 (1.49%)
+    detail_3_energy: 19.408309 (0.88%)
+    detail_4_energy: 8.929238 (0.41%)
+    detail_5_energy: 6.038593 (0.27%)
+  Statistical Properties:
+    Average mean: -0.102721
+    Average std: 1.219365
+    Average skewness: -0.282136
+    Average kurtosis: 30.080325
+
+Feature Set: RW_quat_mag_haar
+  Total Energy: 2000.040339
+    approx_energy: 1827.393059 (91.37%)
+    detail_1_energy: 67.722349 (3.39%)
+    detail_2_energy: 58.390651 (2.92%)
+    detail_3_energy: 24.365099 (1.22%)
+    detail_4_energy: 11.107268 (0.56%)
+    detail_5_energy: 11.061914 (0.55%)
+  Statistical Properties:
+    Average mean: 0.007918
+    Average std: 1.278274
+    Average skewness: -0.356604
+    Average kurtosis: 59.516284
+
+Feature Set: RW_quat_mag_coif2
+  Total Energy: 2240.508889
+    approx_energy: 2118.050790 (94.53%)
+    detail_1_energy: 55.517379 (2.48%)
+    detail_2_energy: 30.967458 (1.38%)
+    detail_3_energy: 20.957838 (0.94%)
+    detail_4_energy: 8.401121 (0.37%)
+    detail_5_energy: 6.614302 (0.30%)
+  Statistical Properties:
+    Average mean: -0.070934
+    Average std: 1.199670
+    Average skewness: -0.673044
+    Average kurtosis: 27.440172
+
+Feature Set: RW_vel_mag_db4
+  Total Energy: 2130.043307
+    approx_energy: 163.137211 (7.66%)
+    detail_1_energy: 85.979924 (4.04%)
+    detail_2_energy: 136.151181 (6.39%)
+    detail_3_energy: 253.649248 (11.91%)
+    detail_4_energy: 508.587255 (23.88%)
+    detail_5_energy: 982.538489 (46.13%)
+  Statistical Properties:
+    Average mean: 0.063455
+    Average std: 1.107599
+    Average skewness: 0.558028
+    Average kurtosis: 3.506388
+
+Feature Set: RW_vel_mag_haar
+  Total Energy: 2005.793182
+    approx_energy: 94.612116 (4.72%)
+    detail_1_energy: 63.301024 (3.16%)
+    detail_2_energy: 125.310784 (6.25%)
+    detail_3_energy: 231.941270 (11.56%)
+    detail_4_energy: 509.344684 (25.39%)
+    detail_5_energy: 981.283303 (48.92%)
+  Statistical Properties:
+    Average mean: 0.033842
+    Average std: 1.030412
+    Average skewness: 0.189257
+    Average kurtosis: 2.746910
+
+Feature Set: RW_vel_mag_coif2
+  Total Energy: 2610.623122
+    approx_energy: 604.900553 (23.17%)
+    detail_1_energy: 80.833138 (3.10%)
+    detail_2_energy: 136.809665 (5.24%)
+    detail_3_energy: 291.682570 (11.17%)
+    detail_4_energy: 517.228176 (19.81%)
+    detail_5_energy: 979.169020 (37.51%)
+  Statistical Properties:
+    Average mean: 0.065402
+    Average std: 1.322742
+    Average skewness: 0.215390
+    Average kurtosis: 4.512895
+
+Feature Set: RW_mag_mag_db4
+  Total Energy: 2196.477793
+    approx_energy: 1236.510234 (56.30%)
+    detail_1_energy: 91.195951 (4.15%)
+    detail_2_energy: 174.762752 (7.96%)
+    detail_3_energy: 155.498368 (7.08%)
+    detail_4_energy: 220.972779 (10.06%)
+    detail_5_energy: 317.537710 (14.46%)
+  Statistical Properties:
+    Average mean: 0.061349
+    Average std: 1.418964
+    Average skewness: -0.059483
+    Average kurtosis: 1.279398
+
+Feature Set: RW_mag_mag_haar
+  Total Energy: 2010.417015
+    approx_energy: 1030.496975 (51.26%)
+    detail_1_energy: 106.415946 (5.29%)
+    detail_2_energy: 146.293332 (7.28%)
+    detail_3_energy: 170.225190 (8.47%)
+    detail_4_energy: 236.804612 (11.78%)
+    detail_5_energy: 320.180961 (15.93%)
+  Statistical Properties:
+    Average mean: 0.021631
+    Average std: 1.416020
+    Average skewness: -0.149631
+    Average kurtosis: 1.238797
+
+Feature Set: RW_mag_mag_coif2
+  Total Energy: 2292.046172
+    approx_energy: 1331.213908 (58.08%)
+    detail_1_energy: 92.255667 (4.03%)
+    detail_2_energy: 158.447063 (6.91%)
+    detail_3_energy: 169.634344 (7.40%)
+    detail_4_energy: 230.550065 (10.06%)
+    detail_5_energy: 309.945124 (13.52%)
+  Statistical Properties:
+    Average mean: 0.134302
+    Average std: 1.408583
+    Average skewness: -0.082396
+    Average kurtosis: 1.576090
+
+Feature Set: RF_quat_mag_db4
+  Total Energy: 2113.879485
+    approx_energy: 1897.801837 (89.78%)
+    detail_1_energy: 110.747960 (5.24%)
+    detail_2_energy: 51.204664 (2.42%)
+    detail_3_energy: 32.222433 (1.52%)
+    detail_4_energy: 14.460028 (0.68%)
+    detail_5_energy: 7.442562 (0.35%)
+  Statistical Properties:
+    Average mean: 0.063172
+    Average std: 1.289095
+    Average skewness: -1.378058
+    Average kurtosis: 30.495272
+
+Feature Set: RF_quat_mag_haar
+  Total Energy: 2046.496231
+    approx_energy: 1705.259173 (83.33%)
+    detail_1_energy: 158.804315 (7.76%)
+    detail_2_energy: 105.359109 (5.15%)
+    detail_3_energy: 40.175409 (1.96%)
+    detail_4_energy: 13.212574 (0.65%)
+    detail_5_energy: 23.685652 (1.16%)
+  Statistical Properties:
+    Average mean: -0.008611
+    Average std: 1.402617
+    Average skewness: 0.031324
+    Average kurtosis: 47.803347
+
+Feature Set: RF_quat_mag_coif2
+  Total Energy: 2397.294805
+    approx_energy: 2206.314744 (92.03%)
+    detail_1_energy: 82.078492 (3.42%)
+    detail_2_energy: 51.878141 (2.16%)
+    detail_3_energy: 34.464021 (1.44%)
+    detail_4_energy: 11.676928 (0.49%)
+    detail_5_energy: 10.882479 (0.45%)
+  Statistical Properties:
+    Average mean: 0.079785
+    Average std: 1.292056
+    Average skewness: 0.950205
+    Average kurtosis: 32.700585
+
+Feature Set: RF_vel_mag_db4
+  Total Energy: 2163.530634
+    approx_energy: 174.573231 (8.07%)
+    detail_1_energy: 139.375754 (6.44%)
+    detail_2_energy: 116.537105 (5.39%)
+    detail_3_energy: 306.565636 (14.17%)
+    detail_4_energy: 508.975205 (23.53%)
+    detail_5_energy: 917.503704 (42.41%)
+  Statistical Properties:
+    Average mean: -0.047112
+    Average std: 1.162210
+    Average skewness: 0.443148
+    Average kurtosis: 19.228460
+
+Feature Set: RF_vel_mag_haar
+  Total Energy: 2000.519370
+    approx_energy: 81.615453 (4.08%)
+    detail_1_energy: 75.504628 (3.77%)
+    detail_2_energy: 159.122801 (7.95%)
+    detail_3_energy: 269.916004 (13.49%)
+    detail_4_energy: 554.780542 (27.73%)
+    detail_5_energy: 859.579942 (42.97%)
+  Statistical Properties:
+    Average mean: -0.009914
+    Average std: 1.059252
+    Average skewness: -0.097411
+    Average kurtosis: 27.185441
+
+Feature Set: RF_vel_mag_coif2
+  Total Energy: 2115.135992
+    approx_energy: 140.343947 (6.64%)
+    detail_1_energy: 70.584356 (3.34%)
+    detail_2_energy: 177.160610 (8.38%)
+    detail_3_energy: 318.605029 (15.06%)
+    detail_4_energy: 478.100470 (22.60%)
+    detail_5_energy: 930.341579 (43.98%)
+  Statistical Properties:
+    Average mean: 0.055454
+    Average std: 1.089057
+    Average skewness: -1.033771
+    Average kurtosis: 21.298069
+
+Feature Set: RF_mag_mag_db4
+  Total Energy: 3341.653388
+    approx_energy: 2524.257457 (75.54%)
+    detail_1_energy: 284.432330 (8.51%)
+    detail_2_energy: 143.263225 (4.29%)
+    detail_3_energy: 114.589028 (3.43%)
+    detail_4_energy: 140.637533 (4.21%)
+    detail_5_energy: 134.473814 (4.02%)
+  Statistical Properties:
+    Average mean: -0.170494
+    Average std: 1.759684
+    Average skewness: -0.056392
+    Average kurtosis: 8.519213
+
+Feature Set: RF_mag_mag_haar
+  Total Energy: 2069.542227
+    approx_energy: 1258.257877 (60.80%)
+    detail_1_energy: 187.213372 (9.05%)
+    detail_2_energy: 219.780418 (10.62%)
+    detail_3_energy: 131.350839 (6.35%)
+    detail_4_energy: 166.219234 (8.03%)
+    detail_5_energy: 106.720487 (5.16%)
+  Statistical Properties:
+    Average mean: -0.040227
+    Average std: 1.522718
+    Average skewness: 0.326872
+    Average kurtosis: 9.955901
+
+Feature Set: RF_mag_mag_coif2
+  Total Energy: 3976.828785
+    approx_energy: 3173.418193 (79.80%)
+    detail_1_energy: 229.660017 (5.77%)
+    detail_2_energy: 153.600930 (3.86%)
+    detail_3_energy: 149.146461 (3.75%)
+    detail_4_energy: 159.062031 (4.00%)
+    detail_5_energy: 111.941152 (2.81%)
+  Statistical Properties:
+    Average mean: -0.336212
+    Average std: 1.801206
+    Average skewness: -0.410716
+    Average kurtosis: 7.449477
+
+RECONSTRUCTION QUALITY:
+----------------------------------------
+Signal: LF_quat_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: LF_vel_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: LF_mag_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: LW_quat_mag
+  db4 reconstruction error: nan
+  haar reconstruction error: nan
+  coif2 reconstruction error: nan
+
+Signal: LW_vel_mag
+  db4 reconstruction error: nan
+  haar reconstruction error: nan
+  coif2 reconstruction error: nan
+
+Signal: LW_mag_mag
+  db4 reconstruction error: nan
+  haar reconstruction error: nan
+  coif2 reconstruction error: nan
+
+Signal: ST_quat_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: ST_vel_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: ST_mag_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: RW_quat_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: RW_vel_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: RW_mag_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: RF_quat_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: RF_vel_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+Signal: RF_mag_mag
+  db4 reconstruction error: 0.00000000
+  haar reconstruction error: 0.00000000
+  coif2 reconstruction error: 0.00000000
+
+RECOMMENDATIONS:
+----------------------------------------
+Based on the wavelet analysis:
+
+1. Best reconstruction quality: ST_vel_mag_db4 (Error: 0.00000000)
+2. Highest energy signal-wavelet combination: RF_mag_mag_coif2 (Energy: 3976.828785)
+3. For noise reduction: Use Daubechies wavelets (db4) with 4-5 decomposition levels
+4. For feature extraction: Focus on detail coefficients at levels 2-4
+5. For compression: Use Haar wavelet with energy-based thresholding
+
+================================================================================
+END OF REPORT
+================================================================================

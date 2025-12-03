@@ -1,0 +1,16 @@
+{
+  "gnn_correlation": {
+    "config": {
+      "enable_transformer": false,
+      "enable_gnn": true,
+      "enable_feature_selection": false,
+      "enable_correlation": true
+    },
+    "training_time": 125895.17643713951,
+    "best_val_acc": 0.6020126826578439,
+    "test_accuracy": 0.14837648993012742,
+    "test_f1": 0.15828309509464492,
+    "test_precision": 0.2144145998836603,
+    "test_recall": 0.14837648993012742
+  }
+}

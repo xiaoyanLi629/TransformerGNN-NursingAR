@@ -1,0 +1,16 @@
+{
+  "full_model_no_wavelet": {
+    "config": {
+      "enable_transformer": true,
+      "enable_gnn": true,
+      "enable_feature_selection": true,
+      "enable_correlation": true
+    },
+    "training_time": 30988.590946912766,
+    "best_val_acc": 0.46759767770280874,
+    "test_accuracy": 0.193865959863688,
+    "test_f1": 0.2378335524059,
+    "test_precision": 0.34534878349261605,
+    "test_recall": 0.193865959863688
+  }
+}

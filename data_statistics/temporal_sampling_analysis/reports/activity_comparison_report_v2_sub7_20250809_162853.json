@@ -1,0 +1,96 @@
+{
+  "analysis_timestamp": "2025-08-09 16:28:53",
+  "subject_id": "7",
+  "activities": [
+    "change clothes",
+    "wash in bed"
+  ],
+  "data_shape": [
+    1000,
+    70
+  ],
+  "mean_difference_top10": [
+    {
+      "feature_index": 54,
+      "feature_name": "Mag_Y_RW",
+      "activity1_mean": -0.700839111328125,
+      "activity2_mean": 0.092558837890625,
+      "absolute_difference": 0.7933979492187501
+    },
+    {
+      "feature_index": 45,
+      "feature_name": "Quat_Z_RW",
+      "activity1_mean": 0.3492766648146,
+      "activity2_mean": -0.22788831908814,
+      "absolute_difference": 0.57716498390274
+    },
+    {
+      "feature_index": 43,
+      "feature_name": "Quat_X_RW",
+      "activity1_mean": -0.24412931184449999,
+      "activity2_mean": -0.7568545579199999,
+      "absolute_difference": 0.5127252460754999
+    },
+    {
+      "feature_index": 55,
+      "feature_name": "Mag_Z_RW",
+      "activity1_mean": -0.070299072265625,
+      "activity2_mean": 0.282949951171875,
+      "absolute_difference": 0.3532490234375
+    },
+    {
+      "feature_index": 53,
+      "feature_name": "Mag_X_RW",
+      "activity1_mean": -0.321595947265625,
+      "activity2_mean": -0.64641455078125,
+      "absolute_difference": 0.32481860351562497
+    },
+    {
+      "feature_index": 42,
+      "feature_name": "Quat_W_RW",
+      "activity1_mean": -0.5678887390283001,
+      "activity2_mean": -0.30051257337829995,
+      "absolute_difference": 0.2673761656500001
+    },
+    {
+      "feature_index": 41,
+      "feature_name": "Mag_Z_ST",
+      "activity1_mean": -0.016541259765625,
+      "activity2_mean": -0.256931640625,
+      "absolute_difference": 0.240390380859375
+    },
+    {
+      "feature_index": 68,
+      "feature_name": "Mag_Y_RF",
+      "activity1_mean": -0.087225341796875,
+      "activity2_mean": -0.3015712890625,
+      "absolute_difference": 0.21434594726562503
+    },
+    {
+      "feature_index": 13,
+      "feature_name": "Mag_Z_LF",
+      "activity1_mean": 0.6814912109375,
+      "activity2_mean": 0.890070068359375,
+      "absolute_difference": 0.20857885742187499
+    },
+    {
+      "feature_index": 69,
+      "feature_name": "Mag_Z_RF",
+      "activity1_mean": -0.245735595703125,
+      "activity2_mean": -0.44156103515625,
+      "absolute_difference": 0.195825439453125
+    }
+  ],
+  "overall_statistics": {
+    "activity1": {
+      "mean_signal_strength": 0.038386600805238855,
+      "signal_variability": 0.11495162101960152,
+      "signal_range": 0.5532154993180137
+    },
+    "activity2": {
+      "mean_signal_strength": 0.029987660758289864,
+      "signal_variability": 0.03762840342989563,
+      "signal_range": 0.19693127559298276
+    }
+  }
+}

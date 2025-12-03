@@ -1,0 +1,16 @@
+{
+  "full_model": {
+    "config": {
+      "enable_transformer": true,
+      "enable_gnn": true,
+      "enable_feature_selection": true,
+      "enable_correlation": true
+    },
+    "training_time": 156920.10159897804,
+    "best_val_acc": 0.6579818031430935,
+    "test_accuracy": 0.23170982326346073,
+    "test_f1": 0.21713318079732488,
+    "test_precision": 0.23616332445371216,
+    "test_recall": 0.23170982326346073
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "minimal_baseline": {
+    "config": {
+      "enable_transformer": false,
+      "enable_gnn": false,
+      "enable_feature_selection": true,
+      "enable_correlation": false
+    },
+    "training_time": 210.38283729553223,
+    "best_val_acc": 0.5216432313206507,
+    "test_accuracy": 0.2127003699136868,
+    "test_f1": 0.22305313020831322,
+    "test_precision": 0.3590923597773011,
+    "test_recall": 0.2127003699136868
+  }
+}
